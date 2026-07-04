@@ -1,0 +1,14 @@
+Package: GreenChargeTools
+Title: Operational Analysis Tools for EV Charging Stations
+Version: 0.1.0
+Authors@R:
+    person("Salma","Nurbayani",
+    email="24611063@students.uii.ac.id",
+    role=c("aut","cre"))
+Description: Package untuk membantu analisis operasional
+    PT Green Charge Indonesia.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
